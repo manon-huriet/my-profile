@@ -1,0 +1,60 @@
+body {
+    background-color: pink;
+    font-family: Arial;
+    color: black;
+    line-height: 1.5;
+}
+
+/*cards*/
+.card-white {
+    background-color: rgba(85, 107, 47, 0.5);
+    padding: 20px;
+    margin: 20px auto;
+    width: 700px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/*container*/
+.container {
+    width: 800px;
+    margin: 40px auto;
+}
+
+/*titres*/
+h1, h2, h3 {
+    color: white;
+}
+
+/* Image ronde */
+.img-circle {
+    border-radius: 50%;
+}
+
+/* Lien bouton */
+.btn {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/*hover bouton*/
+.btn:hover {
+    background-color: white;
+    color: black;
+}
+
+/*liste réseaux sociaux horizontale*/
+.list-inline {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list-inline > li {
+    display: inline;
+    padding: 0 20px;
+}
